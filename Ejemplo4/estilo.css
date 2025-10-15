@@ -1,0 +1,10 @@
+body {
+    background-color: #ff0000; /*define color de fondo*/
+}
+p {
+    /* Ejemplo 5 Comentarios sobre las propiedades de las etiquetas */
+/*  font-family:'Tahoma'; define una fuente
+    font-size:24px; define el tamaño en 24 pixeles */
+    font-style:inherit; /*define el texto en negrita*/
+    text-align:center; /*define alineación centrada de texto*/
+}

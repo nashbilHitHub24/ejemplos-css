@@ -1,0 +1,12 @@
+section{
+    background-color:red;
+}
+section{
+    background-color:#FF0000;
+}
+section{
+    background-color:rgb(255,0,0);
+}
+section{
+    background-color:hsla(0, 100%, 59%, 0.733);
+}
